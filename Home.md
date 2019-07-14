@@ -5,7 +5,7 @@ This wiki is written to help you get your way around the code base. Remember the
 All of the code is contained in the `src/` folder. The `3rdparty/` folder contains all of the dependencies the whole project needs. The `Database/` folder contains the database schema. the `scripts/` folder contains all of the scripts to install dependencies & compile the project.
 
 The project is separated in 10 parts:
-* [Database (Database/)](database.md) That's the database schema and basic item information
+* [Database (Database/)](https://github.com/JDoeBoy/osIROSE-new/wiki/Database) That's the database schema and basic item information
 * [Scripts (scripts/)](scripts.md) That's the lua code for gameplay scripting
 * [Integration testing (src/bot/)](bot.md) That's the code for a pseudo client that does integration testing against the server
 * [Core (src/core/)](core.md) The core code that contains all of the shared code (database, factories, threading, networking and so on)
