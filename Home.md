@@ -13,7 +13,7 @@ The project is separated in 10 parts:
 * [LoginServer (src/login/)](https://github.com/JDoeBoy/osIROSE-new/wiki/login.md) The login server is coded here
 * [CharServer (src/char/)](https://github.com/JDoeBoy/osIROSE-new/wiki/char.md) The character server is coded here
 * [WorldServer (src/map/)](https://github.com/JDoeBoy/osIROSE-new/wiki/map.md) The world server
-* [NodeServer (src/node/)](https://github.com/JDoeBoy/osIROSE-new/wiki/Node.md) The node server
+* [NodeServer (src/node/)](https://github.com/JDoeBoy/osIROSE-new/wiki/Node) The node server
 * [Tests (src/tests/)](tests.md) All of the unit tests for the codebase
 
 The client for the game is 112_112_na, you can find it [here](https://mega.nz/#F!8AkG3TzJ!6eoMc65tHmF_d_6nAvf8ZA). This client needs to be patched with the latest patch that can be found [here](https://github.com/dev-osrose/osIROSE-new/releases). To run the game, there is a start.bat file where you'll have to change the IP address to the server IP. Then run that file.
