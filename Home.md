@@ -23,4 +23,5 @@ To create an account, you'll have to use the SQL function `create_account(userna
 # How can you contribute?
 It's really simple! We are trying to replicate the official server for now. This means that the client should perfectly run. One easy thing is to test around, see on the server logs which packet isn't implemented and implement it. Ask on gitter if you don't know what to do :)
 
-* [Bug Reports (.github/ISSUE_TEMPLATE/)](https://github.com/JDoeBoy/osIROSE-new/wiki/ISSUE_TEMPLATE/bug_report.md) for the proper, format template.
+* [Bug Reports (.github/ISSUE_TEMPLATE/)](https://github.com/JDoeBoy/osIROSE-new/wiki/ISSUE_TEMPLATE/bug_report.md) for a bug format template.
+* [Feature Request (.GitHub/ISSUE_TEMPLATE/)](https://github.com/JDoeBoy/osIROSE-new/blob/trunk/.github/ISSUE_TEMPLATE/feature_request.md) for a feature request template.
