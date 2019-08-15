@@ -12,7 +12,7 @@ Configurations are set for server connections:
     MapServer mapServer;  //
     NodeServer nodeServer;  //
 
-Information that is gathered and put into the ServerData configuration:
+Information that is gathered and put into the Database configuration:
 
     Database;
     host  //Database host address
@@ -21,7 +21,7 @@ Information that is gathered and put into the ServerData configuration:
     password  //Database Password
     port  //3306 is used as the default communications port
     
-Information that is gathered and put into the LoginServer configuration:
+Information that is gathered and put into the ServerData configuration:
 
     Config::ServerData, 
     id 
@@ -38,23 +38,50 @@ Information that is gathered and put into the LoginServer configuration:
     accessLevel
     mode
 
-This information is gathered and put into the CharServer configuration:
+This information is gathered and put into the LoginServer configuration:
 
-    (Core::Config::LoginServer, createAccountOnFail, clientPort, iscPort, accessLevel, logLevel);
+    Config::LoginServer
+    createAccountOnFail
+    clientPort
+    iscPort
+    accessLevel
+    logLevel
     
-This is information gathered and put into the MapServer configuration:
+This is information gathered and put into the CharServer configuration:
 
-    (Core::Config::CharServer, worldName, loginIp, loginUser, loginPassword, clientPort, iscPort, instantCharDelete, accessLevel, logLevel);
+    Config::CharServer
+    worldName
+    loginIp
+    loginUser
+    loginPassword
+    clientPort
+    iscPort
+    instantCharDelet
+    accessLevel
+    logLevel
 
-This infromation is gathered and put into the NodeServer configuration:
+This infromation is gathered and put into the MapServer configuration:
 
-    (Core::Config::MapServer, channelName, charIp, charUser, charPassword, clientPort, iscPort, accessLevel, mapId, luaScript, logLevel);
+    Config::MapServer
+    channelName
+    charIp
+    charUser
+    charPassword
+    clientPort
+    iscPort
+    accessLevel
+    mapId
+    luaScript
+    logLevel
 
-This 
+This is information gathered and put into the NodeServer configuration:
 
-    (Core::Config::NodeServer, loginIp, loginPort, logLevel);
-    
-    (Core::Config::Configuration, database, serverData, loginServer, charServer, mapServer, nodeServer);
+    Config::NodeServer
+    loginIp
+    loginPort
+    logLevel
+
+(Core::Config::Configuration, database, serverData, loginServer, charServer, mapServer, nodeServer);
 
 
 This file is designed to use, or create your configuration file, for the server.
