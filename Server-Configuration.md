@@ -1,7 +1,7 @@
 https://github.com/dev-osrose/osIROSE-new/blob/trunk/src/core/include/config.h
 
 1. Create server.json file in memory
-2. Populate server.json file with information from this file, as well as information about your system. (Ip4)
+2. Populate server.json file with information from this file, as well as information about your system.
 3. Export server.json file to disk
 
 Configurations are set for server connections:
@@ -11,6 +11,22 @@ Configurations are set for server connections:
     CharServer charServer;  //Configuration information, for the Character Server
     MapServer mapServer;  //Configuration information, for the Map Server
     NodeServer nodeServer;  //Configuration information, for the Node Server
+
+Information that is gathered and put into the configuration:
+
+    Database;
+    host  //Database host address
+    database  //Database Name
+    user  //Database Username
+    password  //Database Password
+    port  //3306 is used as the default communications port
+    
+(Core::Config::ServerData, id, externalIp, listenIp, iscListenIp, autoConfigureUrl, core_dump_path, parentId, maxConnections, useThreads, autoConfigureAddress, maxThreads, accessLevel, mode);
+    (Core::Config::LoginServer, createAccountOnFail, clientPort, iscPort, accessLevel, logLevel);
+    (Core::Config::CharServer, worldName, loginIp, loginUser, loginPassword, clientPort, iscPort, instantCharDelete, accessLevel, logLevel);
+    (Core::Config::MapServer, channelName, charIp, charUser, charPassword, clientPort, iscPort, accessLevel, mapId, luaScript, logLevel);
+    (Core::Config::NodeServer, loginIp, loginPort, logLevel);
+    (Core::Config::Configuration, database, serverData, loginServer, charServer, mapServer, nodeServer);
 
 
 This file is designed to use, or create your configuration file, for the server.
