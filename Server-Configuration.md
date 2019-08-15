@@ -8,13 +8,13 @@ When the server is run, it looks to see if the configuration has been set up, if
 
 Configurations are set for server connections:
 
-    ServerData serverData;  //
     LoginServer loginServer;  //
     CharServer charServer;  //
     MapServer mapServer;  //
-    NodeServer nodeServer;  //
 
-Information that is gathered and put into the Database configuration:
+The ServerData, and Database, are used to populate more than one configuration file.  Information that is shared, like IP address, login, etc.
+
+Information that is gathered about the Database and it's configuration:
 
     Database;
     host  //Database host address
@@ -23,7 +23,7 @@ Information that is gathered and put into the Database configuration:
     password  //Database Password
     port  //3306 is used as the default communications port
     
-Information that is gathered and put into the ServerData configuration:
+Information that is gathered about the server, to be used in other Configuration files.
 
     Config::ServerData, 
     id 
