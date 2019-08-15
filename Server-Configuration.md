@@ -1,5 +1,7 @@
 https://github.com/dev-osrose/osIROSE-new/blob/trunk/src/core/include/config.h
 
+When the server is run, it looks to see if the configuration has been set up, if not, it proceeds to build a new configuration file.
+
 1. Create server.json file in memory
 2. Populate server.json file with information from this file, as well as information about your system.
 3. Export server.json file to disk
