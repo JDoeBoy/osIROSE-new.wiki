@@ -6,13 +6,13 @@ https://github.com/dev-osrose/osIROSE-new/blob/trunk/src/core/include/config.h
 
 Configurations are set for server connections:
 
-    ServerData serverData;  //location of Server data (STB, etc)
-    LoginServer loginServer;  //Configuration information, for the Login Server
-    CharServer charServer;  //Configuration information, for the Character Server
-    MapServer mapServer;  //Configuration information, for the Map Server
-    NodeServer nodeServer;  //Configuration information, for the Node Server
+    ServerData serverData;  //
+    LoginServer loginServer;  //
+    CharServer charServer;  //
+    MapServer mapServer;  //
+    NodeServer nodeServer;  //
 
-Information that is gathered and put into the configuration:
+Information that is gathered and put into the ServerData configuration:
 
     Database;
     host  //Database host address
@@ -21,11 +21,39 @@ Information that is gathered and put into the configuration:
     password  //Database Password
     port  //3306 is used as the default communications port
     
-(Core::Config::ServerData, id, externalIp, listenIp, iscListenIp, autoConfigureUrl, core_dump_path, parentId, maxConnections, useThreads, autoConfigureAddress, maxThreads, accessLevel, mode);
+Information that is gathered and put into the LoginServer configuration:
+
+    Config::ServerData, 
+    id 
+    externalIp
+    listenIp
+    iscListenIp
+    autoConfigureUrl
+    core_dump_path
+    parentId
+    maxConnections
+    useThreads
+    autoConfigureAddress
+    maxThreads
+    accessLevel
+    mode
+
+This information is gathered and put into the CharServer configuration:
+
     (Core::Config::LoginServer, createAccountOnFail, clientPort, iscPort, accessLevel, logLevel);
+    
+This is information gathered and put into the MapServer configuration:
+
     (Core::Config::CharServer, worldName, loginIp, loginUser, loginPassword, clientPort, iscPort, instantCharDelete, accessLevel, logLevel);
+
+This infromation is gathered and put into the NodeServer configuration:
+
     (Core::Config::MapServer, channelName, charIp, charUser, charPassword, clientPort, iscPort, accessLevel, mapId, luaScript, logLevel);
+
+This 
+
     (Core::Config::NodeServer, loginIp, loginPort, logLevel);
+    
     (Core::Config::Configuration, database, serverData, loginServer, charServer, mapServer, nodeServer);
 
 
