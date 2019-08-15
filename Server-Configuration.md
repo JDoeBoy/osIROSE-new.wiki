@@ -1,5 +1,18 @@
 https://github.com/dev-osrose/osIROSE-new/blob/trunk/src/core/include/config.h
 
+1. Create server.json file in memory
+2. Populate server.json file with information from this file, as well as information about your system. (Ip4)
+3. Export server.json file to disk
+
+Configurations are set for server connections:
+
+    ServerData serverData;  //location of Server data (STB, etc)
+    LoginServer loginServer;  //Configuration information, for the Login Server
+    CharServer charServer;  //Configuration information, for the Character Server
+    MapServer mapServer;  //Configuration information, for the Map Server
+    NodeServer nodeServer;  //Configuration information, for the Node Server
+
+
 This file is designed to use, or create your configuration file, for the server.
 
 We use a json file to configure the servers (and/or command line options). The goal would be to write a github wiki page to document every option in the config file to indicate the following:
