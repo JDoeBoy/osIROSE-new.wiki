@@ -24,11 +24,11 @@ The ServerData, and Database, are used to populate more than one configuration f
 Information that is gathered about the Database and it's configuration:
 
     Database;
-    host  //Database host address
-    database  //Database Name
-    user  //Database Username
-    password  //Database Password
-    port  //3306 is used as the default communications port
+    host       --Default is 127.0.0.1, this is the database host address.
+    database   --Default database name, defaults to "osirose"
+    user       --Database username is "root"
+    password   --Default password is left blank "", password should never be left blank.
+    port       --3306 is used as the default communications port
     
 Information that is gathered about the server, to be used in other Configuration files.
 
