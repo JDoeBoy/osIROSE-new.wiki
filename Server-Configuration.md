@@ -10,11 +10,13 @@ So you don't have to write the whole file by hand.
 2. Populate server.json file with information from this file, as well as information about your system.
 3. Export server.json file to disk
 
-Configurations are set for server connections:
+### Configurations are set for server connections:
 
 LoginServer - [Login Server](https://github.com/JDoeBoy/osIROSE-new/wiki/Login)
+
 CharServer - [Character Server](https://github.com/JDoeBoy/osIROSE-new/wiki/Char)
-MapServer - [Map Server](/Map-Server)
+
+MapServer - [Map Server](https://github.com/JDoeBoy/osIROSE-new/wiki/Map)
 
 The ServerData, and Database, are used to populate more than one configuration file.  This information is shared by multiple configurations.
 
