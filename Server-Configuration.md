@@ -1,3 +1,4 @@
+# config.h
 https://github.com/dev-osrose/osIROSE-new/blob/trunk/src/core/include/config.h
 
 The file is automatically created if not found when launching any server
