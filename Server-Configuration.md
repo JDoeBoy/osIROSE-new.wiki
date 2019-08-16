@@ -12,9 +12,9 @@ So you don't have to write the whole file by hand.
 
 Configurations are set for server connections:
 
-    LoginServer - Login Server
-    CharServer - Character Server
-    MapServer - Map Server
+LoginServer - [Login Server](/login-server)
+CharServer - [Character Server](/Character-Server)
+MapServer - [Map Server](/Map-Server)
 
 The ServerData, and Database, are used to populate more than one configuration file.  This information is shared by multiple configurations.
 
