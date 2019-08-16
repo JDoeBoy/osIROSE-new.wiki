@@ -12,7 +12,7 @@ So you don't have to write the whole file by hand.
 
 Configurations are set for server connections:
 
-LoginServer - [Login Server](/login-server)
+LoginServer - [Login Server](https://github.com/JDoeBoy/osIROSE-new/wiki/Login)
 CharServer - [Character Server](https://github.com/JDoeBoy/osIROSE-new/wiki/Char)
 MapServer - [Map Server](/Map-Server)
 
