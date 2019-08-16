@@ -2,9 +2,9 @@ https://github.com/dev-osrose/osIROSE-new/blob/trunk/src/core/include/config.h
 
 The file is automatically created if not found when launching any server
 And it's automatically populated for you with default values,
-So you don't have to write the whole file by hand
+So you don't have to write the whole file by hand.  
 
-When the server is run, it looks to see if the configuration has been set up, if not, it proceeds to build a new configuration file.
+## **What it does:**
 
 1. Create server.json file in memory
 2. Populate server.json file with information from this file, as well as information about your system.
@@ -12,11 +12,11 @@ When the server is run, it looks to see if the configuration has been set up, if
 
 Configurations are set for server connections:
 
-    LoginServer loginServer;  //
-    CharServer charServer;  //
-    MapServer mapServer;  //
+    LoginServer - Login Server
+    CharServer - Character Server
+    MapServer - Map Server
 
-The ServerData, and Database, are used to populate more than one configuration file.  Information that is shared, like IP address, login, etc.
+The ServerData, and Database, are used to populate more than one configuration file.  This information is shared by multiple configurations.
 
 Information that is gathered about the Database and it's configuration:
 
