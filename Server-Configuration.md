@@ -13,7 +13,7 @@ So you don't have to write the whole file by hand.
 Configurations are set for server connections:
 
 LoginServer - [Login Server](/login-server)
-CharServer - [Character Server](/Character-Server)
+CharServer - [Character Server](https://github.com/JDoeBoy/osIROSE-new/wiki/Char)
 MapServer - [Map Server](/Map-Server)
 
 The ServerData, and Database, are used to populate more than one configuration file.  This information is shared by multiple configurations.
